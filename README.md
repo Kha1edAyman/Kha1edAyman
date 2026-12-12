@@ -1,5 +1,25 @@
-## 👋 About Me<br><br>I'm an AI & Machine Learning Engineer with a strong interest in building intelligent systems and AI-powered applications.<br><br>Currently, I'm expanding my knowledge in **Machine Learning, Natural Language Processing (NLP), and Large Language Models (LLMs)**, with a particular focus on developing practical AI solutions.<br><br>### 🚀 Background & Interests<br><br>- 🤖 **AI & Machine Learning:** Exploring ML algorithms, model development, NLP, and LLMs.<br>- 🌐 **Web Development:** Strong background in building web applications and understanding full-stack development.<br>- 🏥 **Medical Data:** Familiar with medical datasets and their applications in data analysis and machine learning.<br>- 🦾 **Robotics:** Hands-on academic exposure to robotics concepts and intelligent systems.<br><br>### 🎯 What I'm Working On<br><br>- Deepening my knowledge of NLP and LLMs.<br>- Building practical Machine Learning projects.<br>- Exploring the integration of AI into real-world software applications.<br>- Bridging the gap between AI research and software engineering.<br><br>**I believe in building technology that goes beyond experiments and solves real-world problems.**
+## 👋 About Me
 
+**AI & Machine Learning Engineer** passionate about turning AI research into scalable, real-world applications. Currently focused on **Machine Learning, NLP, and LLMs**.
+
+---
+
+### ⚡ Core Interests & Background
+
+- 🧠 **AI & Machine Learning:** Designing end-to-end ML models, with a growing focus on NLP and LLMs.
+- 💻 **Full-Stack Web:** Building modern web applications and integrating intelligent systems into production.
+- 🩺 **Healthcare AI:** Applying data analysis and machine learning techniques to medical datasets.
+- 🤖 **Robotics:** Hands-on experience with robotics fundamentals and embedded intelligent systems.
+
+---
+
+### 🎯 Current Focus
+
+- 🔬 Diving deeper into **NLP architectures and LLM applications**.
+- 🛠️ Building practical, end-to-end **Machine Learning projects**.
+- 🔗 Bridging the gap between **AI models and software engineering**.
+
+> *"Building technology that goes beyond experiments to solve real-world problems."*
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/khaled4ai) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Kha1edAyman) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/20931562) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@khaled4ai) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@UCf2tItursCHvdYoiVw63F0Q) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:khaledaymen519@gmail.com) 
